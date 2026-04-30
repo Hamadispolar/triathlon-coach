@@ -117,8 +117,7 @@ As a competitive triathlete, I wanted to explore how large language models can d
 ## 👤 Author
 
 **Hamad Ibrahim Alhammadi**  
-Competitive Triathlete · iOS Design Challenge Winner (Sandooq Al Watan, 2024)  
-Abu Dhabi, UAE
+
 
 ---
 
